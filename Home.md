@@ -6,8 +6,8 @@ Of course, it can also be used as the UI interface of frpc, so that there is no 
 After startup, the icon will be displayed in the system tray, and the software name configured by ini will be displayed when the mouse is put up.
 Target program default name CmdUI.exe (Windows), which can be changed to another name. When starting, the configuration execution actions in the INI file with the same name as the program will be read.
 
-**For example**, to install as the UI of FRPC, change the program name to frpcUI.exe , put in frpc.exe In the same directory, create a frcpUI.ini File (utf8 encoding)
-The description of ini is as follows:
+**For example**, to install as the UI of FRPC, change the program name to frpcUI.exe , put in frpc.exe In the same directory, create a frcpUI.ini File (utf8 encoding)  
+The description of ini is as follows:  
 **::title, the name of the software, the name of the tray display and the name of the upper left corner of the main interface to facilitate multiple runtime identification**
 title=frpc
 **::host, executor, CMD under windows, bash under Linux**
