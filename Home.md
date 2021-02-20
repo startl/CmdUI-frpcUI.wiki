@@ -1,4 +1,4 @@
-**# Welcome to the CmdUI-frpcUI wiki!**
+**Welcome to the CmdUI-frpcUI wiki!**
 
 The cross platform command line UI wrapper is based on vs2019 + QT, using INI file configuration action, can be used as a general command line program UI.
 Of course, it can also be used as the UI interface of frpc, so that there is no need to display the command line window on the desktop to keep the desktop fresh.
